@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build artifacts
+.tmp/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temp Word files
+~$*.docx
+
+# Screenshots (dev only)
+screenshot-*.png
+
+# Deployment guide (internal doc)
+*.docx
+
+# Internal dev files
+.claude/
+code-review*.md
+src/
+package.json
+package-lock.json
+tailwind.config.js
+Mum website prompt.txt
+assets/Notes_260421_181438.txt
+assets/logo.png
