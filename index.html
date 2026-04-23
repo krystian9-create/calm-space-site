@@ -12,8 +12,8 @@
   <style>
     html { scroll-behavior: smooth; }
     body { background-color: #F1EEE9; color: #344A3E; }
-    .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out; }
-    .faq-answer.open { max-height: 500px; transition: max-height 0.5s ease-in; }
+    .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out; padding: 0; }
+    .faq-answer.open { max-height: 500px; padding: 0 1.5rem 1.5rem; transition: max-height 0.5s ease-in; }
     .faq-chevron { transition: transform 0.3s ease; }
     .faq-chevron.open { transform: rotate(180deg); }
     .nav-scrolled { background-color: rgba(241, 238, 233, 0.97); backdrop-filter: blur(8px); box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
@@ -72,8 +72,7 @@
             You don't need a diagnosis. You just need someone to listen.
           </h1>
           <div class="space-y-3 font-body text-base text-forest/80 leading-relaxed mb-8 max-w-lg mx-auto lg:mx-0">
-            <p>There are a lot of people in this world with no one to talk to. No one who will just sit still, stay quiet, and actually hear them - without fixing, judging, or rushing off.</p>
-            <p class="font-medium text-forest">Especially men.</p>
+            <p>There are a lot of people in this world with no one to talk to. No one who will just sit still, stay quiet, and actually hear them - without fixing, judging, or rushing off. Especially men.</p>
             <p>You've learned to carry everything alone. To be strong. To shrug and say "I'm fine" when you're not.</p>
             <p>This isn't therapy. I don't have a licence, and I won't give you a diagnosis. I'm not here to label you or fix you.</p>
             <p class="font-semibold text-forest text-lg">I'm here to listen.</p>
@@ -113,15 +112,8 @@
   <!-- ==================== ABOUT LUCY ==================== -->
   <section id="about" class="py-20 lg:py-28 bg-cream">
     <div class="max-w-7xl mx-auto px-6 lg:px-8">
-      <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
-        <!-- Left: Image -->
-        <div class="relative">
-          <div class="rounded-3xl overflow-hidden shadow-xl">
-            <img src="assets/lucy-3.jpg" alt="Lucy - Calm Space Conversations" class="w-full h-auto object-cover aspect-[4/5]" loading="lazy">
-          </div>
-          <div class="absolute -bottom-4 -right-4 w-20 h-20 dot-pattern opacity-30 rounded-lg hidden lg:block" aria-hidden="true"></div>
-        </div>
-        <!-- Right: Text -->
+      <div class="max-w-3xl mx-auto">
+        <!-- Text only -->
         <div>
           <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl text-forest mb-6">Meet Lucy</h2>
           <div class="space-y-4 text-forest/80 leading-relaxed">
@@ -336,7 +328,7 @@
             <span class="font-display text-lg text-forest pr-4">What services do you offer?</span>
             <svg class="faq-chevron w-5 h-5 text-sage flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
           </button>
-          <div class="faq-answer px-6 pb-6">
+          <div class="faq-answer">
             <p class="text-forest/70 leading-relaxed">I offer two types of sessions: a <strong>free 15-minute intro call</strong> so we can see if this is the right fit for you, and a <strong>50-minute listening session for $50 AUD</strong> where we have a full, deep conversation. Both are conducted via WhatsApp video or phone call.</p>
           </div>
         </div>
@@ -346,7 +338,7 @@
             <span class="font-display text-lg text-forest pr-4">How do I schedule and pay?</span>
             <svg class="faq-chevron w-5 h-5 text-sage flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
           </button>
-          <div class="faq-answer px-6 pb-6">
+          <div class="faq-answer">
             <p class="text-forest/70 leading-relaxed">Click any "Book" button on this page, choose your preferred date and time, and fill in the short intake form. For paid sessions, payment is processed securely through Stripe at the time of booking. You'll receive a confirmation email with all the details.</p>
           </div>
         </div>
@@ -356,18 +348,8 @@
             <span class="font-display text-lg text-forest pr-4">What if I need to reschedule or cancel?</span>
             <svg class="faq-chevron w-5 h-5 text-sage flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
           </button>
-          <div class="faq-answer px-6 pb-6">
+          <div class="faq-answer">
             <p class="text-forest/70 leading-relaxed">You can reschedule or cancel free of charge up to <strong>6 hours before</strong> your appointment. Cancellations made less than 6 hours before the session are non-refundable. You can manage your booking through the link in your confirmation email.</p>
-          </div>
-        </div>
-        <!-- FAQ 4 -->
-        <div class="bg-cream rounded-2xl overflow-hidden">
-          <button class="faq-btn w-full flex items-center justify-between p-6 text-left" aria-expanded="false">
-            <span class="font-display text-lg text-forest pr-4">Is this therapy or medical advice?</span>
-            <svg class="faq-chevron w-5 h-5 text-sage flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
-          </button>
-          <div class="faq-answer px-6 pb-6">
-            <p class="text-forest/70 leading-relaxed"><strong>No.</strong> Calm Space Conversations is not therapy, counselling, psychology, or medical treatment. I am not a licensed therapist or medical professional. These sessions are for emotional support and active listening only. If you are in crisis or need professional mental health support, please contact Lifeline on <strong>13 11 14</strong> or Beyond Blue on <strong>1300 22 4636</strong>.</p>
           </div>
         </div>
         <!-- FAQ 5 -->
@@ -376,7 +358,7 @@
             <span class="font-display text-lg text-forest pr-4">How are sessions conducted?</span>
             <svg class="faq-chevron w-5 h-5 text-sage flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
           </button>
-          <div class="faq-answer px-6 pb-6">
+          <div class="faq-answer">
             <p class="text-forest/70 leading-relaxed">All sessions are via <strong>WhatsApp video or phone call</strong>. When you book, you'll provide your WhatsApp number. Lucy will call you at your appointment time. You can be anywhere - at home, in your car, on a walk - wherever you feel comfortable.</p>
           </div>
         </div>
@@ -386,7 +368,7 @@
             <span class="font-display text-lg text-forest pr-4">What is distant Reiki?</span>
             <svg class="faq-chevron w-5 h-5 text-sage flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
           </button>
-          <div class="faq-answer px-6 pb-6">
+          <div class="faq-answer">
             <p class="text-forest/70 leading-relaxed">Distant Reiki is a gentle energy practice that can be offered during our conversation to help restore calm and balance. It's completely optional - just let me know if you're open to it. There's no physical contact involved, and many people find it deeply relaxing.</p>
           </div>
         </div>
